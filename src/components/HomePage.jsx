@@ -1,5 +1,5 @@
 import house from "../assets/images/heroImage.png";
-import SearchBox from "./SearchBox";
+// import SearchBox from "./SearchBox";
 
 function HomePage() {
   return (
@@ -32,7 +32,7 @@ function HomePage() {
       </div>
 
       <div className="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 w-full max-w-4xl px-10 z-20">
-        <SearchBox />
+        {/* <SearchBox /> */}
       </div>
     </section>
   );

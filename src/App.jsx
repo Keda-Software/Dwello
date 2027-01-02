@@ -1,25 +1,14 @@
 import './App.css'
-import Navbar from './components/Navbar'
-import Hero from './components/Hero'
-import Houses from './components/Houses'
-import Why from './components/Why'
-import PropertyCard from './components/PropertyCard'
-import Testimonial from './components/Testimonial'
-import Questions from './components/Questions'
-import Footer from './components/Footer'
+import Header from './components/Header'
+import HomePage from './components/HomePage'
+
 
 function App() {
   
   return (
     <>
-    <Navbar/>
-    <Hero/>
-      <Houses />
-      <Why />
-      <PropertyCard />
-      <Testimonial />
-      <Questions />
-      <Footer />
+    <Header/>
+    <HomePage/>
 
     </>
   )
